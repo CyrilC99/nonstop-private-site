@@ -90,7 +90,8 @@ input[type=date],input[type=datetime-local]{color-scheme:dark;font-family:'Cinze
       "provider": {
         "@type": "Organization",
         "name": "NONSTOP PRIVATE",
-        "url": "https://nonstop-private.com/"
+        "url": "https://nonstop-private.com/",
+        "@id": "https://nonstop-private.com/#organization"
       }
     },
     {
@@ -192,6 +193,51 @@ input[type=date],input[type=datetime-local]{color-scheme:dark;font-family:'Cinze
 <style>.np-mbar{display:none}@media (max-width:760px){.np-mbar{display:flex;align-items:center;gap:12px}}</style>
 <style id="np-lang-css">.np-lang{position:relative;display:inline-block}.np-lang>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(205,176,122,.6);color:#CDB07A;font-family:'Cinzel',serif;font-size:13px;letter-spacing:.08em;box-sizing:border-box;user-select:none}.np-lang>summary::-webkit-details-marker{display:none}.np-lang[open]>summary{background:#CDB07A;color:#000}.np-lang-list{position:absolute;right:0;top:calc(100% + 8px);z-index:60;min-width:150px;background:#0a0a0a;border:1px solid rgba(205,176,122,.45);padding:6px 0;display:flex;flex-direction:column}.np-lang-list a,.np-lang-list span{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 18px;font-family:'Cinzel',serif;font-size:13px;letter-spacing:.12em;color:#BDB9B1;white-space:nowrap}.np-lang-list a:hover{color:#CDB07A}.np-lang-list span{color:#CDB07A}.np-lang-list b{font-weight:400;width:24px;color:#CDB07A}</style>
 <script>document.addEventListener('click',function(e){document.querySelectorAll('details.np-lang[open]').forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://nonstop-private.com/#organization",
+      "name": "NONSTOP PRIVATE",
+      "url": "https://nonstop-private.com/",
+      "logo": "https://nonstop-private.com/assets/1dc6fc973aa1697848d75fe5e358ee17.png",
+      "sameAs": [
+        "https://www.instagram.com/np_private_worldwide/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nonstop-private.com/#website",
+      "url": "https://nonstop-private.com/",
+      "name": "NONSTOP PRIVATE",
+      "inLanguage": "de",
+      "publisher": {
+        "@id": "https://nonstop-private.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nonstop-private.com/de/nightclubs-dubai.html#webpage",
+      "url": "https://nonstop-private.com/de/nightclubs-dubai.html",
+      "name": "Die besten Clubs in Dubai: VIP Tische | NONSTOP PRIVATE",
+      "inLanguage": "de",
+      "isPartOf": {
+        "@id": "https://nonstop-private.com/#website"
+      },
+      "publisher": {
+        "@id": "https://nonstop-private.com/#organization"
+      },
+      "description": "VIP Tische in den besten Clubs von Dubai: Raspoutine, BLU, The Avenue, CÉ LA VI, BUND, NYX und Ushuaïa Dubai Harbour. Tischreservierung, Gästeliste, Chauffeur und die größten Partys der Saison.",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://nonstop-private.com/assets/seo-nightclub-dubai-hero.jpg"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <div style="background: #000000; color: #FFFFFF; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; min-width: 0">
