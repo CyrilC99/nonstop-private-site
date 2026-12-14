@@ -115,7 +115,12 @@
         hv.src = mm('(max-aspect-ratio: 1/1)') ? hv.getAttribute('data-m') : hv.getAttribute('data-d');
         hv.muted = true; var p = hv.play(); if (p && p.catch) p.catch(function () {});
       };
-      hv.addEventListener('playing', function () { hv.style.opacity = '1'; }, { once: true });
+      hv.addEventListener('playing', function () {
+        hv.style.opacity = '1';
+        /* the film carries its own soft veil: lighten the photo's dark layer so colours stay rich */
+        var ov = hv.nextElementSibling;
+        if (ov && ov.tagName === 'DIV' && !ov.children.length) { ov.style.transition = 'background-color 1.6s ease'; ov.style.backgroundColor = 'rgba(0,0,0,.22)'; }
+      }, { once: true });
       if (d.readyState === 'complete') setTimeout(start, 200); else w.addEventListener('load', function () { setTimeout(start, 200); }, { once: true });
       var vis = true;
       var sync = function () { if (!hv.currentSrc) return; if (vis && !d.hidden) { var q = hv.play(); if (q && q.catch) q.catch(function () {}); } else hv.pause(); };
