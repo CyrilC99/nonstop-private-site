@@ -104,7 +104,8 @@
   var hero = d.querySelector('.np-hero > img:first-child, .np-hero > picture:first-child > img, .np-hero2 > img:first-child');
   var sec = hero && hero.closest('section'), hh = sec ? sec.offsetHeight : 0;
   var hv = sec && sec.querySelector('video.np-hvid');
-  var layers = [hero, hv].filter(Boolean);
+  /* the homepage film keeps its full frame: no enlargement, no parallax on it */
+  var layers = hv ? [] : [hero].filter(Boolean);
   layers.forEach(function (l) { l.classList.add('np-par'); });
 
   /* 6. homepage film: loads after the page, skipped on data saver, paused when out of sight */
