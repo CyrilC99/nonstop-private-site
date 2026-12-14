@@ -101,8 +101,8 @@
   }
 
   /* 3 + 5. hero parallax (scroll) and drift (mouse) */
-  var hero = d.querySelector('.np-hero > img:first-child, .np-hero2 > img:first-child');
-  var sec = hero && hero.parentElement, hh = sec ? sec.offsetHeight : 0;
+  var hero = d.querySelector('.np-hero > img:first-child, .np-hero > picture:first-child > img, .np-hero2 > img:first-child');
+  var sec = hero && hero.closest('section'), hh = sec ? sec.offsetHeight : 0;
   var hv = sec && sec.querySelector('video.np-hvid');
   var layers = [hero, hv].filter(Boolean);
   layers.forEach(function (l) { l.classList.add('np-par'); });
@@ -113,7 +113,10 @@
     if (!conn.saveData && !/2g$/.test(conn.effectiveType || '')) {
       var start = function () {
         hv.src = mm('(max-aspect-ratio: 1/1)') ? hv.getAttribute('data-m') : hv.getAttribute('data-d');
-        hv.muted = true; var p = hv.play(); if (p && p.catch) p.catch(function () {});
+        hv.muted = true;
+        /* first play picks up exactly on the poster frame, later loops go through the soft black */
+        hv.addEventListener('loadedmetadata', function () { try { hv.currentTime = 0.72; } catch (e) {} }, { once: true });
+        var p = hv.play(); if (p && p.catch) p.catch(function () {});
       };
       hv.addEventListener('playing', function () {
         hv.style.opacity = '1';
