@@ -103,7 +103,26 @@
   /* 3 + 5. hero parallax (scroll) and drift (mouse) */
   var hero = d.querySelector('.np-hero > img:first-child, .np-hero2 > img:first-child');
   var sec = hero && hero.parentElement, hh = sec ? sec.offsetHeight : 0;
-  if (hero) hero.classList.add('np-par');
+  var hv = sec && sec.querySelector('video.np-hvid');
+  var layers = [hero, hv].filter(Boolean);
+  layers.forEach(function (l) { l.classList.add('np-par'); });
+
+  /* 6. homepage film: loads after the page, skipped on data saver, paused when out of sight */
+  if (hv) {
+    var conn = navigator.connection || {};
+    if (!conn.saveData && !/2g$/.test(conn.effectiveType || '')) {
+      var start = function () {
+        hv.src = mm('(max-aspect-ratio: 1/1)') ? hv.getAttribute('data-m') : hv.getAttribute('data-d');
+        hv.muted = true; var p = hv.play(); if (p && p.catch) p.catch(function () {});
+      };
+      hv.addEventListener('playing', function () { hv.style.opacity = '1'; }, { once: true });
+      if (d.readyState === 'complete') setTimeout(start, 200); else w.addEventListener('load', function () { setTimeout(start, 200); }, { once: true });
+      var vis = true;
+      var sync = function () { if (!hv.currentSrc) return; if (vis && !d.hidden) { var q = hv.play(); if (q && q.catch) q.catch(function () {}); } else hv.pause(); };
+      d.addEventListener('visibilitychange', sync);
+      if ('IntersectionObserver' in w) new IntersectionObserver(function (es) { vis = es[0].isIntersecting; sync(); }).observe(sec);
+    }
+  }
   var mx = 0, my = 0, hx = 0, hy = 0;
 
   /* 5. cursor ring, magnetic buttons, photos that follow the pointer */
@@ -150,7 +169,8 @@
       hx += (mx - hx) * 0.06; hy += (my - hy) * 0.06;
       if (Math.abs(mx - hx) > 0.001 || Math.abs(my - hy) > 0.001) again = true;
       var px = fine ? hx * -18 : 0, py = Math.min(y, hh) * 0.12 + (fine ? hy * -12 : 0);
-      hero.style.translate = px.toFixed(2) + 'px ' + py.toFixed(2) + 'px';
+      var tr = px.toFixed(2) + 'px ' + py.toFixed(2) + 'px';
+      layers.forEach(function (l) { l.style.translate = tr; });
     }
     if (prog) {
       var max = (d.documentElement.scrollHeight - w.innerHeight) || 1;
