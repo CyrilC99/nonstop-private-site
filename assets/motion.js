@@ -30,11 +30,6 @@
     '.np-lz{opacity:0;transition:opacity 1s ease}.np-lz.np-ld{opacity:1}' +
     '.np-par{top:-12%!important;bottom:auto!important;left:-2%!important;right:auto!important;height:124%!important;width:104%!important;max-width:none!important}' +
     '.svc-media img{transition:transform 1s ' + O + ',filter .6s ease,translate 1.1s ' + O + '}' +
-    /* 5. mouse: a gold ring follows the pointer */
-    '#np-cur{position:fixed;left:0;top:0;width:34px;height:34px;margin:-17px 0 0 -17px;border:1px solid rgba(205,176,122,.8);border-radius:50%;pointer-events:none;z-index:300;opacity:0;transition:width .4s ' + O + ',height .4s ' + O + ',margin .4s ' + O + ',background-color .4s ease,border-color .4s ease,opacity .3s ease}' +
-    '#np-cur.np-on{opacity:1}' +
-    '#np-cur.np-big{width:66px;height:66px;margin:-33px 0 0 -33px;background-color:rgba(205,176,122,.1);border-color:rgba(205,176,122,.45)}' +
-    '#np-cur.np-down{width:24px;height:24px;margin:-12px 0 0 -12px}' +
     '.np-mag{transition:translate .6s ' + O + ',box-shadow .5s ease}';
   var st = d.createElement('style'); st.textContent = css; d.head.appendChild(st);
 
@@ -134,20 +129,12 @@
   }
   var mx = 0, my = 0, hx = 0, hy = 0;
 
-  /* 5. cursor ring, magnetic buttons, photos that follow the pointer */
-  var cur = null, cx = -100, cy = -100, rx = -100, ry = -100;
+  /* 5. magnetic buttons and photos that follow the pointer (no custom cursor: Cyril prefers the normal one) */
   if (fine) {
-    cur = d.createElement('div'); cur.id = 'np-cur'; cur.setAttribute('aria-hidden', 'true'); d.body.appendChild(cur);
-    var HOT = 'a, button, summary, label, input, textarea, select, .svc-card, [role="button"]';
     d.addEventListener('mousemove', function (e) {
-      cx = e.clientX; cy = e.clientY; cur.classList.add('np-on');
       mx = (e.clientX / w.innerWidth) - 0.5; my = (e.clientY / w.innerHeight) - 0.5;
       kick();
     }, { passive: true });
-    d.addEventListener('mouseover', function (e) { cur.classList.toggle('np-big', !!(e.target.closest && e.target.closest(HOT))); }, { passive: true });
-    d.addEventListener('mouseout', function (e) { if (!e.relatedTarget) cur.classList.remove('np-on'); }, { passive: true });
-    d.addEventListener('mousedown', function () { cur.classList.add('np-down'); }, { passive: true });
-    d.addEventListener('mouseup', function () { cur.classList.remove('np-down'); }, { passive: true });
 
     d.querySelectorAll('a[style*="background: #CDB07A"], button[style*="background: #CDB07A"], .np-send').forEach(function (b) {
       b.classList.add('np-mag');
@@ -184,11 +171,6 @@
     if (prog) {
       var max = (d.documentElement.scrollHeight - w.innerHeight) || 1;
       prog.style.transform = 'scaleX(' + Math.min(1, y / max).toFixed(4) + ')';
-    }
-    if (cur) {
-      rx += (cx - rx) * 0.2; ry += (cy - ry) * 0.2;
-      cur.style.transform = 'translate(' + rx.toFixed(1) + 'px,' + ry.toFixed(1) + 'px)';
-      if (Math.abs(cx - rx) > 0.2 || Math.abs(cy - ry) > 0.2) again = true;
     }
     if (again) kick();
   }
