@@ -1,0 +1,303 @@
+<meta charset="utf-8">
+<title>Guide privé Dubaï</title>
+<meta name="claude:search" content="Guide de voyage privé de Dubaï en noir et or, en français, anglais et allemand, à lire en faisant défiler comme un carnet. Chaque adresse a sa photo encadrée et un texte sur fond noir, avec un bouton de réservation WhatsApp, un lien Instagram et un bouton pour l'ajouter à sa sélection, envoyée ensuite en un message. Ressemble à un carnet d'adresses de luxe ou à un magazine de voyage.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--gold:#CDB07A;--ink:#F2EFE9;--mute:#B9B4AA;--line:#2A2824;--bg:#000;--card:#0C0B0A}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.55 'Cormorant Garamond',Georgia,serif;overflow-x:clip}
+a{color:inherit}
+button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:560px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+header{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.96);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:#000;z-index:21}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+.logo{font:500 13px/1 'Cinzel',serif;letter-spacing:.3em}
+.langs{display:flex;gap:6px}
+.langs button{min-height:36px;min-width:44px;border:1px solid rgba(205,176,122,.55);background:transparent;color:var(--ink);font:500 11px/1 'Cinzel',serif;letter-spacing:.12em;cursor:pointer}
+.langs button.on{background:var(--gold);color:#000;border-color:var(--gold)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:12px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border:1px solid var(--line);font:500 11px/1 'Cinzel',serif;letter-spacing:.14em;text-decoration:none;color:var(--mute)}
+.chips a.on{border-color:var(--gold);color:var(--gold)}
+.cover{padding-block:28px 40px}
+.frame{border:1px solid rgba(205,176,122,.55);padding:6px}
+.frame img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.cover h1{margin:28px 0 12px;font:400 36px/1.1 'Cinzel',serif;letter-spacing:.05em}
+.lead{margin:0;font-size:21px;line-height:1.5;color:var(--ink)}
+.small{margin:12px 0 0;font:400 12px/1.6 'Montserrat',sans-serif;letter-spacing:.05em;color:var(--mute)}
+.gline{height:1px;width:64px;background:var(--gold);margin-top:22px}
+section.ch{padding-block:36px 8px;border-top:1px solid var(--line)}
+.chh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:26px}
+.chh h2{margin:0;font:400 30px/1.1 'Cinzel',serif;letter-spacing:.06em}
+.chh span{font:500 11px/1 'Cinzel',serif;letter-spacing:.2em;color:var(--gold)}
+.card{margin-bottom:42px}
+.card .frame img{aspect-ratio:4/3}
+.k{margin-top:16px;font:500 11px/1.4 'Cinzel',serif;letter-spacing:.2em;color:var(--gold)}
+.card h3{margin:8px 0 10px;font:400 26px/1.15 'Cinzel',serif;letter-spacing:.05em}
+.tip{margin:0;font-size:20px;line-height:1.5}
+.info{margin:10px 0 0;padding-left:12px;border-left:1px solid var(--gold);font:400 12.5px/1.6 'Montserrat',sans-serif;letter-spacing:.03em;color:var(--mute)}
+.acts{display:flex;gap:10px;margin-top:18px}
+.cta{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 16px;background:var(--gold);color:#000;text-decoration:none;font:500 12px/1 'Cinzel',serif;letter-spacing:.14em;text-align:center}
+.sq{flex:none;display:inline-flex;align-items:center;justify-content:center;width:50px;height:50px;border:1px solid rgba(205,176,122,.7);background:transparent;color:var(--gold);cursor:pointer;padding:0}
+.sq.on{background:var(--gold);color:#000}
+.ag{list-style:none;margin:0;padding:0}
+.ag li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.ag li:last-child{border-bottom:1px solid var(--line)}
+.ag b{font:500 12px/1.4 'Cinzel',serif;letter-spacing:.08em;color:var(--gold)}
+.ag strong{display:block;font-weight:600;font-size:20px;line-height:1.3}
+.ag small{display:block;margin-top:3px;font:400 12px/1.55 'Montserrat',sans-serif;color:var(--mute)}
+.end{padding-block:48px 140px;border-top:1px solid var(--line);text-align:center}
+.end h2{margin:18px 0 12px;font:400 30px/1.15 'Cinzel',serif;letter-spacing:.06em}
+.end .gline{margin:0 auto}
+.ghost{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:12px;border:1px solid var(--gold);text-decoration:none;font:500 12px/1 'Cinzel',serif;letter-spacing:.14em}
+.bar{position:fixed;z-index:30;left:0;right:0;bottom:0;background:rgba(0,0,0,.97);border-top:1px solid rgba(205,176,122,.5);padding:12px 0 calc(12px + env(safe-area-inset-bottom,0px))}
+.bar .wrap{display:flex;align-items:center;gap:12px}
+.bar p{margin:0;flex:1;font:500 12px/1.4 'Cinzel',serif;letter-spacing:.1em}
+.bar p small{display:block;font:400 11px/1.4 'Montserrat',sans-serif;letter-spacing:.02em;color:var(--mute);text-transform:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .cta{flex:none}
+@media (min-width:900px){.wrap{max-width:980px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}.cover .in{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:end}.cover h1{margin-top:0}}
+.more{margin:6px 0 40px}
+.more h4{margin:0 0 4px;font:500 12px/1.4 'Cinzel',serif;letter-spacing:.2em;color:var(--gold)}
+.r{padding:18px 0;border-top:1px solid var(--line)}
+.r:last-child{border-bottom:1px solid var(--line)}
+.r h5{margin:0 0 6px;font:400 21px/1.2 'Cinzel',serif;letter-spacing:.05em}
+.r p{margin:0;font-size:19px;line-height:1.45;color:var(--ink)}
+.r .acts{margin-top:12px}
+.r .cta{min-height:44px;flex:0 1 auto;padding:0 20px}
+.r .sq{width:44px;height:44px}
+@media (min-width:900px){.more{grid-column:1/-1;columns:2;column-gap:44px}.r{break-inside:avoid}}
+</style>
+
+<header><div class="wrap">
+  <div class="hd"><div class="logo">NONSTOP PRIVATE</div><div class="langs" id="langs"></div></div>
+  <nav class="chips" id="chips"></nav>
+</div></header>
+<main id="main"></main>
+<div class="bar" id="bar" hidden><div class="wrap"><p id="barTxt"></p><a class="cta" id="barCta" target="_blank" rel="noopener"></a></div></div>
+
+<script>
+{
+const WA = 'https://wa.me/33766909971?text=';
+const IGI = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>';
+const WAI = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.6a9.4 9.4 0 0 0-8.1 14.2L2.6 21.4l4.7-1.2A9.4 9.4 0 1 0 12 2.6z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>';
+const PLUS = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
+const CHECK = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+const UI = {
+ fr: {ch:{c:'Dubaï',h:'Hôtels',t:'Tables',p:'Plages',n:'Nuits',x:'Expériences',a:'Agenda',v:'Venir',e:'NP'}, book:'Réserver', ask:'Demander',
+  wa: n => `Bonjour NONSTOP PRIVATE, je souhaite réserver ${n} à Dubaï. Mes dates : `,
+  cover:['Le Dubaï de NONSTOP PRIVATE','Saison 2026/27. Nos adresses, une par écran : touchez à droite pour avancer.','Mis à jour en continu'],
+  agT:'Les dates à réserver', agB:'Préparer mes dates', agW:'Bonjour NONSTOP PRIVATE, je prépare un séjour à Dubaï. Mes dates : ',
+  end:['Un message suffit.','Tables, villas, yachts, chauffeurs : un seul contact, jour et nuit, et un devis précis et gratuit.','Écrire sur WhatsApp','Le membership NONSTOP PRIVATE','Bonjour NONSTOP PRIVATE, je viens de lire votre guide de Dubaï. '],
+  mem:'https://nonstop-private.com/fr/membership.html', prev:'Écran précédent', next:'Écran suivant'},
+ en: {ch:{c:'Dubai',h:'Hotels',t:'Tables',p:'Beaches',n:'Nights',x:'Experiences',a:'Agenda',v:'Getting there',e:'NP'}, book:'Book', ask:'Ask us',
+  wa: n => `Hello NONSTOP PRIVATE, I would like to book ${n} in Dubai. My dates: `,
+  cover:['The Dubai of NONSTOP PRIVATE','Season 2026/27. Our addresses, one per screen: tap on the right to move on.','Updated all season'],
+  agT:'The dates to book', agB:'Plan my dates', agW:'Hello NONSTOP PRIVATE, I am planning a stay in Dubai. My dates: ',
+  end:['One message is enough.','Tables, villas, yachts, drivers: one contact, day and night, and a precise, free quote.','Write on WhatsApp','The NONSTOP PRIVATE membership','Hello NONSTOP PRIVATE, I have just read your Dubai guide. '],
+  mem:'https://nonstop-private.com/membership.html', prev:'Previous screen', next:'Next screen'},
+ de: {ch:{c:'Dubai',h:'Hotels',t:'Tische',p:'Strände',n:'Nächte',x:'Erlebnisse',a:'Agenda',v:'Anreise',e:'NP'}, book:'Reservieren', ask:'Anfragen',
+  wa: n => `Hallo NONSTOP PRIVATE, ich möchte ${n} in Dubai reservieren. Meine Daten: `,
+  cover:['Das Dubai von NONSTOP PRIVATE','Saison 2026/27. Unsere Adressen, eine pro Bildschirm: rechts tippen, um weiterzugehen.','Laufend aktualisiert'],
+  agT:'Die Termine zum Reservieren', agB:'Meine Daten planen', agW:'Hallo NONSTOP PRIVATE, ich plane einen Aufenthalt in Dubai. Meine Daten: ',
+  end:['Eine Nachricht genügt.','Tische, Villen, Yachten, Fahrer: ein Kontakt, Tag und Nacht, und ein genaues, kostenloses Angebot.','Auf WhatsApp schreiben','Die NONSTOP PRIVATE Mitgliedschaft','Hallo NONSTOP PRIVATE, ich habe gerade Ihren Dubai Guide gelesen. '],
+  mem:'https://nonstop-private.com/de/membership.html', prev:'Vorheriger Bildschirm', next:'Nächster Bildschirm'}
+};
+
+// [chapter, image, name, zone, instagram, {fr:[tip, info], en:[...], de:[...]}]
+const V = [
+ ['h','atlantis-the-royal-dubai','Atlantis The Royal','Palm Jumeirah','atlantistheroyal',{
+  fr:['Le resort spectaculaire du croissant de la Palm : la piscine Cloud 22 sur le toit, une plage face à la mer et plusieurs des tables les plus demandées de la ville.','Hôtel · Carbone et d’autres grandes tables sont dans le resort'],
+  en:['The striking resort on the Palm crescent: the Cloud 22 rooftop pool, a beach facing the sea and several of the city’s most requested tables.','Hotel · Carbone and other great tables are inside the resort'],
+  de:['Das spektakuläre Resort auf dem Halbmond der Palm: der Rooftop Pool Cloud 22, ein Strand am Meer und einige der gefragtesten Tische der Stadt.','Hotel · Carbone und andere große Tische liegen im Resort']}],
+ ['h','bvlgari-resort-dubai','Bvlgari Resort Dubai','Jumeira Bay','bvlgariresortdubai',{
+  fr:['Une île privée face à la skyline, le style italien et le calme absolu, à quelques minutes de Downtown.','Hôtel · chambres, suites et villas face à la mer'],
+  en:['A private island facing the skyline, Italian style and complete calm, a few minutes from Downtown.','Hotel · rooms, suites and villas facing the sea'],
+  de:['Eine private Insel gegenüber der Skyline, italienischer Stil und absolute Ruhe, wenige Minuten von Downtown.','Hotel · Zimmer, Suiten und Villen mit Meerblick']}],
+ ['h','mandarin-oriental-jumeira-dubai','Mandarin Oriental Jumeira','Jumeirah Beach Road','mo_jumeira',{
+  fr:['Un resort urbain posé sur la plage, face au golfe et à la skyline, avec Tasca de José Avillez et Netsu de Ross Shonhan.','Hôtel · demandez une suite vue mer, la plage est juste en dessous'],
+  en:['An urban resort right on the beach, facing the Gulf and the skyline, with Tasca by José Avillez and Netsu by Ross Shonhan.','Hotel · ask for a sea view suite, the beach is right below'],
+  de:['Ein Stadtresort direkt am Strand, mit Blick auf den Golf und die Skyline, mit Tasca von José Avillez und Netsu von Ross Shonhan.','Hotel · fragen Sie nach einer Suite mit Meerblick, der Strand liegt direkt darunter']}],
+ ['h','four-seasons-jumeirah-beach-dubai','Four Seasons Jumeirah Beach','Jumeirah','fsdubai',{
+  fr:['Des arches et des terrasses tournées vers la skyline, une base calme au bord de la mer, avec Nammos et Verde sur place.','Hôtel · la plage le jour, la fête le soir, sans prendre la voiture'],
+  en:['Arches and terraces looking towards the skyline, a calm base by the sea, with Nammos and Verde on site.','Hotel · the beach by day, the party at night, without taking the car'],
+  de:['Bögen und Terrassen mit Blick auf die Skyline, eine ruhige Basis am Meer, mit Nammos und Verde vor Ort.','Hotel · tagsüber Strand, abends Party, ganz ohne Auto']}],
+ ['t','carbone-dubai','Carbone','Atlantis The Royal','carbonedxb',{
+  fr:['Lustres, sol en damier et service à la table : l’italo américain de Mario Carbone, l’un des dîners les plus demandés de Dubaï.','Dîner · réservez bien à l’avance pour le weekend'],
+  en:['Chandeliers, a checkerboard floor and tableside service: Mario Carbone’s Italian American, one of the most requested dinners in Dubai.','Dinner · book well ahead for the weekend'],
+  de:['Kronleuchter, Schachbrettboden und Service am Tisch: der Italoamerikaner von Mario Carbone, eines der gefragtesten Abendessen in Dubai.','Abendessen · fürs Wochenende früh reservieren']}],
+ ['t','stay-by-yannick-alleno-dubai','STAY by Yannick Alléno','One&Only The Palm','stay_dubai',{
+  fr:['La haute cuisine française de Yannick Alléno dans une salle intime, avec une expérience dessert à part entière.','Dîner gastronomique · idéal pour une célébration à deux'],
+  en:['Yannick Alléno’s French haute cuisine in an intimate dining room, with a dessert experience of its own.','Fine dining · perfect for a celebration for two'],
+  de:['Die französische Haute Cuisine von Yannick Alléno in einem intimen Saal, mit einem eigenen Dessert Erlebnis.','Gourmetabend · ideal für eine Feier zu zweit']}],
+ ['t','tresind-studio-dubai','Trèsind Studio','St. Regis Gardens, Palm','tresindstudio',{
+  fr:['Le menu dégustation indien immersif du chef Himanshu Saini, trois étoiles Michelin. Arrivez en avance pour un cocktail à Papadom, le bar botanique.','Menu dégustation · les places sont rares, réservez tôt'],
+  en:['Chef Himanshu Saini’s immersive Indian tasting menu, three Michelin stars. Arrive early for a cocktail at Papadom, the botanical bar.','Tasting menu · seats are rare, book early'],
+  de:['Das immersive indische Degustationsmenü von Chef Himanshu Saini, drei Michelin Sterne. Kommen Sie früh für einen Cocktail im Papadom, der botanischen Bar.','Degustationsmenü · wenige Plätze, früh reservieren']}],
+ ['t','la-petite-maison-dubai','La Petite Maison','Gate Village, DIFC','lpmdubai',{
+  fr:['La cuisine niçoise à partager, dans l’une des salles les plus aimées de DIFC, animée du déjeuner jusque tard le soir.','Déjeuner et dîner · les soirs de weekend se remplissent vite'],
+  en:['Niçoise cooking to share, in one of DIFC’s best loved dining rooms, busy from lunch to late evening.','Lunch and dinner · weekend evenings fill up fast'],
+  de:['Küche aus Nizza zum Teilen, in einem der beliebtesten Säle von DIFC, belebt vom Mittag bis spät am Abend.','Mittag und Abend · Wochenendabende sind schnell voll']}],
+ ['t','zuma-dubai','Zuma','Gate Village, DIFC','zumadubai',{
+  fr:['La cuisine japonaise contemporaine sur deux étages, un bar classé parmi les meilleurs du monde, et un lounge où la musique live commence après le dîner.','Dîner · prenez une table tardive, puis montez au lounge'],
+  en:['Contemporary Japanese cooking on two floors, a bar ranked among the world’s best, and a lounge where live music starts after dinner.','Dinner · take a late table, then move up to the lounge'],
+  de:['Zeitgenössische japanische Küche auf zwei Etagen, eine der besten Bars der Welt und eine Lounge, in der nach dem Dinner die Livemusik beginnt.','Abendessen · später Tisch, danach in die Lounge']}],
+ ['t','ce-la-vi-dubai','CÉ LA VI','Address Sky View, Downtown','celavidubai',{
+  fr:['Au 54e étage, la Burj Khalifa en toile de fond : une table asiatique distinguée par le Guide MICHELIN, puis le Sky Bar.','Dîner et cocktails · le coucher du soleil est le meilleur moment'],
+  en:['On the 54th floor with the Burj Khalifa as a backdrop: an Asian table recognised by the MICHELIN Guide, then the Sky Bar.','Dinner and cocktails · sunset is the best moment'],
+  de:['Im 54. Stock, mit dem Burj Khalifa als Kulisse: ein asiatischer Tisch, vom Guide MICHELIN ausgezeichnet, danach die Sky Bar.','Abendessen und Cocktails · der Sonnenuntergang ist der beste Moment']}],
+ ['t','coucou-dubai','CouCou','The View at The Palm','coucourooftop',{
+  fr:['Au 52e étage, la vue sur toute la Palm. Arrivez au coucher du soleil pour la vue, restez pour la fête.','Rooftop · dîner, cocktails et musique jusque tard'],
+  en:['On the 52nd floor, the whole Palm below you. Arrive at sunset for the view, stay for the party.','Rooftop · dinner, cocktails and music until late'],
+  de:['Im 52. Stock, die ganze Palm unter Ihnen. Zum Sonnenuntergang kommen, für die Party bleiben.','Rooftop · Dinner, Cocktails und Musik bis spät']}],
+ ['p','nammos-dubai','Nammos','Four Seasons Jumeirah','nammos.dubai',{
+  fr:['L’esprit du célèbre beach club de Mykonos : classiques grecs, transats et cabanes privées face à la mer.','Toute la journée · arrivez entre 11 h et 12 h 30, la mer est calme'],
+  en:['The spirit of the famous Mykonos beach club: Greek classics, sunbeds and private cabanas facing the sea.','All day · arrive between 11 am and 12.30 pm, when the sea is calm'],
+  de:['Der Geist des berühmten Beach Clubs von Mykonos: griechische Klassiker, Liegen und private Cabanas am Meer.','Den ganzen Tag · zwischen 11 und 12.30 Uhr ankommen, wenn das Meer ruhig ist']}],
+ ['p','gigi-rigolatto-dubai','Gigi Rigolatto','J1 Beach, Jumeirah','gigi_beach_dubai',{
+  fr:['Né à Saint Tropez : cuisine de la Riviera italienne, jardin et parasols blancs. Le long déjeuner du weekend, qui dure tout l’après midi.','Déjeuner · demandez vos transats au bord de l’eau'],
+  en:['Born in Saint Tropez: Italian Riviera cooking, a garden and white parasols. The long weekend lunch that lasts all afternoon.','Lunch · ask for loungers by the water'],
+  de:['In Saint Tropez geboren: Küche der italienischen Riviera, Garten und weiße Sonnenschirme. Das lange Mittagessen am Wochenende, das den ganzen Nachmittag dauert.','Mittagessen · Liegen am Wasser anfragen']}],
+ ['p','cove-beach-dubai','Cove Beach','JBR','covebeachdubai',{
+  fr:['Le beach club festif de JBR : DJ résidents, le restaurant Sierra, et le coucher du soleil sur Ain Dubai.','Plage de 10 h au coucher du soleil · puis la fête commence'],
+  en:['The party beach club of JBR: resident DJs, the Sierra restaurant, and the sunset over Ain Dubai.','Beach from 10 am to sunset · then the party starts'],
+  de:['Der Party Beach Club von JBR: Resident DJs, das Restaurant Sierra und der Sonnenuntergang über Ain Dubai.','Strand von 10 Uhr bis Sonnenuntergang · danach beginnt die Party']}],
+ ['n','raspoutine-dubai','Raspoutine','DIFC','raspoutine.dubai',{
+  fr:['Le nom parisien à DIFC : dîner aux classiques parisiens, puis après minuit les lumières baissent et la salle devient un club.','Dîner et club · les tables près de la piste partent en premier'],
+  en:['The Parisian name in DIFC: dinner with Parisian classics, then after midnight the lights go down and the room becomes a club.','Dinner and club · tables near the dance floor go first'],
+  de:['Der Pariser Name in DIFC: Dinner mit Pariser Klassikern, nach Mitternacht wird das Licht gedimmt und der Saal wird zum Club.','Dinner und Club · Tische nahe der Tanzfläche sind zuerst weg']}],
+ ['t','baoli-dubai','Baoli','J1 Beach, Jumeirah','baoli.dubai',{
+  fr:['L’esprit festif de l’adresse cannoise face à la mer : cuisine d’inspiration asiatique, et la musique qui monte au fil du dîner.','Dîner festif · demandez une table vue mer pour le coucher du soleil'],
+  en:['The festive spirit of the Cannes original by the sea: Asian inspired cooking, and music that rises as dinner goes on.','Festive dinner · ask for a sea view table at sunset'],
+  de:['Der festliche Geist des Originals aus Cannes am Meer: asiatisch inspirierte Küche und Musik, die im Laufe des Abends lauter wird.','Festliches Dinner · Tisch mit Meerblick zum Sonnenuntergang anfragen']}],
+ ['t','verde-dubai','Verde','Four Seasons Jumeirah','verde.dubai',{
+  fr:['Le concept parisien où le spectacle fait partie du dîner : l’une des tables que l’on réserve pour une célébration.','Dîner spectacle · l’ambiance monte au fil de la nuit'],
+  en:['The Parisian concept where the show is part of dinner: one of the tables people book for a celebration.','Dinner show · the mood rises through the night'],
+  de:['Das Pariser Konzept, bei dem die Show Teil des Dinners ist: einer der Tische, die man für eine Feier reserviert.','Dinnershow · die Stimmung steigt im Laufe der Nacht']}],
+ ['t','nahate-dubai','Nahaté','DIFC','nahate_dubai',{
+  fr:['Un grand restaurant club avec salons privés, cigar lounge et table du chef, et les desserts de Yazid Ichemrahen.','Dîner de groupe · il se transforme en célébration'],
+  en:['A large restaurant club with private rooms, a cigar lounge and a chef’s table, and desserts by Yazid Ichemrahen.','Group dinner · it turns into a celebration'],
+  de:['Ein großes Restaurant mit Club, privaten Räumen, Cigar Lounge und Chef’s Table, und Desserts von Yazid Ichemrahen.','Gruppendinner · es wird zur Feier']}],
+];
+const X = [
+ ['x','yacht',{fr:['Un yacht avec équipage','Dubai Marina, la Palm, Burj Al Arab','La ville vue de la mer : une demi journée ou une journée avec capitaine et équipage, baignade au large de la Palm et retour au coucher du soleil.','un yacht avec équipage'],
+  en:['A crewed yacht','Dubai Marina, the Palm, Burj Al Arab','The city from the sea: half a day or a full day with captain and crew, a swim off the Palm and back at sunset.','a crewed yacht'],
+  de:['Eine Yacht mit Crew','Dubai Marina, die Palm, Burj Al Arab','Die Stadt vom Meer aus: ein halber oder ganzer Tag mit Kapitän und Crew, Baden vor der Palm und Rückkehr zum Sonnenuntergang.','eine Yacht mit Crew']}],
+ ['x','desert',{fr:['Le désert, en privé','À une heure de la ville','Les dunes au coucher du soleil, un dîner sous les étoiles loin des foules, en 4x4 avec chauffeur.','une soirée privée dans le désert'],
+  en:['The desert, in private','One hour from the city','The dunes at sunset, a dinner under the stars away from the crowds, by 4x4 with a driver.','a private evening in the desert'],
+  de:['Die Wüste, privat','Eine Stunde von der Stadt','Die Dünen bei Sonnenuntergang, ein Dinner unter den Sternen fern der Menge, im 4x4 mit Fahrer.','einen privaten Abend in der Wüste']}],
+ ['x','villas',{fr:['Villas et penthouses','Palm Jumeirah, Emirates Hills, Jumeira Bay','Pour un groupe ou en famille : une villa avec piscine sur la Palm ou un penthouse face à la skyline. Envoyez vos dates et le nombre de chambres, nous vous envoyons ce qui est libre.','une villa ou un penthouse'],
+  en:['Villas and penthouses','Palm Jumeirah, Emirates Hills, Jumeira Bay','For a group or a family: a villa with a pool on the Palm or a penthouse facing the skyline. Send your dates and the number of bedrooms, we send what is free.','a villa or a penthouse'],
+  de:['Villen und Penthouses','Palm Jumeirah, Emirates Hills, Jumeira Bay','Für eine Gruppe oder die Familie: eine Villa mit Pool auf der Palm oder ein Penthouse mit Blick auf die Skyline. Senden Sie Daten und Zimmerzahl, wir schicken, was frei ist.','eine Villa oder ein Penthouse']}],
+];
+const AG = {
+ fr:[['31 déc.','Le Nouvel An','Feux du Burj Khalifa, galas des palaces et soirées sur la plage'],['21 au 24 janv.','Hero Dubai Desert Classic','Le grand tournoi de golf de l’hiver'],['Vers le 8 fév.','Début du Ramadan','Dates selon l’observation de la lune ; iftars et ambiance plus calme'],['27 mars','Dubai World Cup','La course la plus riche du monde, à Meydan']],
+ en:[['31 Dec','New Year’s Eve','Burj Khalifa fireworks, palace galas and beach parties'],['21 to 24 Jan','Hero Dubai Desert Classic','The great golf tournament of the winter'],['Around 8 Feb','Ramadan begins','Dates depend on the moon sighting; iftars and a calmer mood'],['27 Mar','Dubai World Cup','The richest horse race in the world, at Meydan']],
+ de:[['31. Dez.','Silvester','Feuerwerk am Burj Khalifa, Galas der Palasthotels und Strandpartys'],['21. bis 24. Jan.','Hero Dubai Desert Classic','Das große Golfturnier des Winters'],['Um den 8. Feb.','Beginn des Ramadan','Daten je nach Mondsichtung; Iftars und ruhigere Stimmung'],['27. März','Dubai World Cup','Das höchstdotierte Pferderennen der Welt, in Meydan']]
+};
+const GO = {
+ fr:['Venir à Dubaï','Vols directs depuis toute l’Europe vers DXB ; les jets privés se posent à DXB ou à Dubai World Central. Un chauffeur vous attend à la sortie de l’avion, et reste à disposition tout le séjour.','Organiser mon arrivée','Bonjour NONSTOP PRIVATE, je souhaite organiser mon arrivée à Dubaï (vol, jet privé ou chauffeur). Mes dates : '],
+ en:['Getting to Dubai','Direct flights from all over Europe to DXB; private jets land at DXB or Dubai World Central. A driver waits for you as you leave the plane, and stays with you for the whole stay.','Plan my arrival','Hello NONSTOP PRIVATE, I would like to arrange my arrival in Dubai (flight, private jet or driver). My dates: '],
+ de:['Anreise nach Dubai','Direktflüge aus ganz Europa nach DXB; Privatjets landen in DXB oder Dubai World Central. Ein Fahrer erwartet Sie am Flugzeug und bleibt den ganzen Aufenthalt bei Ihnen.','Meine Ankunft planen','Hallo NONSTOP PRIVATE, ich möchte meine Ankunft in Dubai organisieren (Flug, Privatjet oder Fahrer). Meine Daten: ']
+};
+
+
+const ROWS = [["h", "h", "Address Downtown", "addressdowntown", {"fr": "Au pied du Burj Khalifa, face aux fontaines de Dubaï, avec GĀL et une vue directe sur le spectacle du soir.", "en": "At the foot of the Burj Khalifa, facing the Dubai Fountain, with GĀL and a front row view of the evening show.", "de": "Am Fuß des Burj Khalifa, gegenüber der Dubai Fountain, mit GĀL und direktem Blick auf die abendliche Show."}, "address-downtown"], ["h", "h", "Address Sky View", "addressskyview", {"fr": "Deux tours reliées par une passerelle dans le ciel, avec CÉ LA VI et une piscine à débordement face au Burj Khalifa.", "en": "Two towers linked by a bridge in the sky, with CÉ LA VI and an infinity pool facing the Burj Khalifa.", "de": "Zwei Türme, verbunden durch eine Brücke über der Stadt, mit CÉ LA VI und einem Infinity Pool gegenüber dem Burj Khalifa."}, "address-sky-view"], ["h", "h", "Address Beach Resort", "addressbeachresort", {"fr": "Sur JBR, une piscine à débordement au 77e étage, parmi les plus hautes du monde, face à la Marina et à la Palm.", "en": "On JBR, an infinity pool on the 77th floor, among the highest in the world, facing the Marina and the Palm.", "de": "An der JBR, ein Infinity Pool im 77. Stock, einer der höchsten der Welt, mit Blick auf die Marina und die Palm."}, "address-beach-resort"], ["h", "h", "Burj Al Arab", "jumeirahburjalarab", {"fr": "La voile iconique sur son île privée, des suites en duplex et un service de majordome à chaque étage.", "en": "The iconic sail on its private island, duplex suites and butler service on every floor.", "de": "Das ikonische Segel auf seiner Privatinsel, Duplex Suiten und Butlerservice auf jeder Etage."}, "burj-al-arab"], ["h", "h", "One&Only The Palm", "oothepalm", {"fr": "Un refuge intime d’inspiration andalouse sur la Palm, jardins, plage privée et vue sur la Marina.", "en": "An intimate Andalusian inspired hideaway on the Palm, with gardens, a private beach and views of the Marina.", "de": "Ein intimes Refugium im andalusischen Stil auf der Palm, mit Gärten, Privatstrand und Blick auf die Marina."}, "one-only-the-palm"], ["h", "h", "Armani Hotel Dubai", "armanihoteldxb", {"fr": "Dans le Burj Khalifa, l’univers de Giorgio Armani jusque dans le moindre détail, au dessus des fontaines.", "en": "Inside the Burj Khalifa, the world of Giorgio Armani down to the smallest detail, above the fountains.", "de": "Im Burj Khalifa, die Welt von Giorgio Armani bis ins kleinste Detail, über den Fontänen."}, "armani-hotel-dubai"], ["h", "h", "Jumeirah Al Qasr", "jumeirahalqasr", {"fr": "Un palais arabe à Madinat Jumeirah, avec ses canaux, ses abras et une plage privée face au Burj Al Arab.", "en": "An Arabian palace in Madinat Jumeirah, with its canals, abras and a private beach facing the Burj Al Arab.", "de": "Ein arabischer Palast in Madinat Jumeirah, mit Kanälen, Abras und einem Privatstrand gegenüber dem Burj Al Arab."}, "jumeirah-al-qasr"], ["t", "g", "FZN by Björn Frantzén", "restaurantfzn", {"fr": "À l’Atlantis The Royal, trois étoiles MICHELIN et une poignée de couverts seulement, pour un dîner inoubliable.", "en": "At Atlantis The Royal, three MICHELIN stars and only a handful of seats, for a dinner to remember.", "de": "Im Atlantis The Royal, drei MICHELIN Sterne und nur wenige Plätze, für ein unvergessliches Dinner."}, "restaurantfzn"], ["t", "g", "Orfali Bros", "orfalibros", {"fr": "À Jumeirah, deux étoiles MICHELIN : trois frères d’Alep qui réinventent la cuisine du Moyen Orient.", "en": "In Jumeirah, two MICHELIN stars: three brothers from Aleppo reinventing Middle Eastern cuisine.", "de": "In Jumeirah, zwei MICHELIN Sterne: drei Brüder aus Aleppo, die die Küche des Nahen Ostens neu erfinden."}, "orfalibros"], ["t", "g", "Birch", "birch_dubai", {"fr": "Au Ritz Carlton de DIFC, une nouvelle étoile MICHELIN cette année et parmi les avis les plus enthousiastes de la ville.", "en": "At the Ritz Carlton in DIFC, a new MICHELIN star this year and some of the warmest reviews in the city.", "de": "Im Ritz Carlton in DIFC, ein neuer MICHELIN Stern in diesem Jahr und einige der begeistertsten Bewertungen der Stadt."}, "birch_dubai"], ["t", "g", "Row on 45", "rowon45dubai", {"fr": "Au 45e étage du Grosvenor House, un menu dégustation intimiste au dessus de la Marina.", "en": "On the 45th floor of Grosvenor House, an intimate tasting menu above the Marina.", "de": "Im 45. Stock des Grosvenor House, ein intimes Degustationsmenü über der Marina."}, "rowon45dubai"], ["t", "g", "Kinugawa", "kinugawadubai", {"fr": "Au Jumeirah Marsa Al Arab, cuisine japonaise et française au bord de la piscine, face au Burj Al Arab.", "en": "At Jumeirah Marsa Al Arab, Japanese and French cuisine by the pool, facing the Burj Al Arab.", "de": "Im Jumeirah Marsa Al Arab, japanische und französische Küche am Pool, mit Blick auf den Burj Al Arab."}, "kinugawadubai"], ["t", "f", "Bagatelle", "bagatelledubai", {"fr": "Au Fairmont Dubai, le dîner festif façon Riviera, avec musique, champagne et danse tard dans la nuit.", "en": "At the Fairmont Dubai, the festive French Riviera dinner, with music, champagne and dancing late into the night.", "de": "Im Fairmont Dubai, das festliche Abendessen im Riviera Stil, mit Musik, Champagner und Tanz bis spät in die Nacht."}, "bagatelle-dubai"], ["t", "f", "Sexy Fish", "sexyfishdxb", {"fr": "Cuisine asiatique et produits de la mer dans un décor spectaculaire, pour une soirée glamour.", "en": "Asian cuisine and seafood in a spectacular setting, for a glamorous evening.", "de": "Asiatische Küche und Meeresfrüchte in einem spektakulären Dekor, für einen glamourösen Abend."}, "sexyfishdxb"], ["t", "f", "GĀL", "galdubai", {"fr": "À l’Address Downtown, une salle élégante et animée, avec une terrasse face au Burj Khalifa et un violoniste le soir.", "en": "At the Address Downtown, an elegant and lively dining room with a terrace facing the Burj Khalifa and a violinist at night.", "de": "Im Address Downtown, ein eleganter und lebhafter Speisesaal mit Terrasse vor dem Burj Khalifa und einem Geiger am Abend."}, "galdubai"], ["t", "f", "Amazónico", "amazonicodubai", {"fr": "À DIFC, saveurs d’Amérique latine, musique live et un décor luxuriant et festif.", "en": "In DIFC, Latin American flavours, live music and a lush, festive setting.", "de": "In DIFC, lateinamerikanische Aromen, Livemusik und ein üppiges, festliches Dekor."}, "amazonicodubai"], ["t", "f", "SUSHISAMBA", "sushisambadubai", {"fr": "Au 51e étage du St. Regis sur la Palm, cuisine japonaise, brésilienne et péruvienne avec l’une des vues les plus photographiées de Dubaï.", "en": "On the 51st floor of the St. Regis on the Palm, Japanese, Brazilian and Peruvian cuisine with one of the most photographed views in Dubai.", "de": "Im 51. Stock des St. Regis auf der Palm, japanische, brasilianische und peruanische Küche mit einem der meistfotografierten Ausblicke Dubais."}, "sushisambadubai"], ["t", "f", "Tattu", "tattudubai", {"fr": "Au 74e étage de Ciel à Dubai Marina, cuisine chinoise moderne et vue spectaculaire sur la Palm.", "en": "On the 74th floor of Ciel in Dubai Marina, modern Chinese cuisine and a breathtaking view over the Palm.", "de": "Im 74. Stock des Ciel in Dubai Marina, moderne chinesische Küche und ein atemberaubender Blick auf die Palm."}, "tattu-dubai"], ["t", "f", "Adaline", "adalinedubai", {"fr": "À DIFC, un restaurant lounge où le dîner se prolonge en soirée, élégant et animé.", "en": "In DIFC, a restaurant and lounge where dinner flows into the evening, elegant and lively.", "de": "In DIFC, ein Restaurant mit Lounge, in dem sich das Abendessen in den Abend zieht, elegant und lebhaft."}, "adalinedubai"], ["t", "f", "Aretha", "arethadubai", {"fr": "Aux St. Regis Gardens sur la Palm, musique soul et ambiance chaleureuse et vibrante.", "en": "At the St. Regis Gardens on the Palm, soul music and a warm, vibrant atmosphere.", "de": "In den St. Regis Gardens auf der Palm, Soulmusik und eine warme, mitreißende Atmosphäre."}, "aretha-dubai"], ["t", "f", "COYA", "coyadubai", {"fr": "Au Four Seasons Resort Jumeirah, cuisine péruvienne, pisco et ambiance latine festive.", "en": "At the Four Seasons Resort Jumeirah, Peruvian cuisine, pisco and a festive Latin atmosphere.", "de": "Im Four Seasons Resort Jumeirah, peruanische Küche, Pisco und festliche Latino Atmosphäre."}, "coyadubai"], ["t", "f", "Gaia", "gaia__dxb", {"fr": "À DIFC, une cuisine grecque et méditerranéenne raffinée dans un cadre élégant et animé.", "en": "In DIFC, refined Greek and Mediterranean cuisine in an elegant and lively setting.", "de": "In DIFC, raffinierte griechische und mediterrane Küche in einem eleganten, lebhaften Ambiente."}, "gaia-dubai"], ["t", "f", "Il Gattopardo", "gattopardodubai", {"fr": "Une cuisine italienne raffinée dans une atmosphère élégante et intime.", "en": "Refined Italian cuisine in an elegant, intimate atmosphere.", "de": "Raffinierte italienische Küche in einer eleganten, intimen Atmosphäre."}, "gattopardodubai"], ["p", "b", "Ayla Beach", "aylabeach.ae", {"fr": "Sur Palm West Beach, l’un des beach clubs les mieux notés de la ville : chic méditerranéen, très bonne cuisine et musique live au coucher du soleil.", "en": "On Palm West Beach, one of the best rated beach clubs in the city: Mediterranean chic, great food and live music at sunset.", "de": "Am Palm West Beach, einer der bestbewerteten Beach Clubs der Stadt: mediterraner Chic, hervorragende Küche und Livemusik bei Sonnenuntergang."}, "aylabeach.ae"], ["p", "b", "FIVE Palm Jumeirah", "fivepalmjumeirah", {"fr": "Sur la Palm, face à la Marina, la piscine et la plage les plus festives de Dubaï, avec DJ, pool parties et ambiance jusqu’au coucher du soleil.", "en": "On the Palm, facing the Marina, the most festive pool and beach in Dubai, with DJs, pool parties and a buzz that lasts until sunset.", "de": "Auf der Palm, gegenüber der Marina, der ausgelassenste Pool und Strand Dubais, mit DJs, Poolpartys und Stimmung bis zum Sonnenuntergang."}, "five-palm-jumeirah"], ["p", "b", "Bohemia", "bohemiabyfive", {"fr": "Au FIVE Palm Jumeirah, l’esprit Bali sur la Palm, avec artistes, sushis et parmi les plus belles fêtes de plage de la ville.", "en": "At FIVE Palm Jumeirah, a Bali spirit on the Palm, with performers, sushi and some of the best beach parties in town.", "de": "Im FIVE Palm Jumeirah, Bali Flair auf der Palm, mit Künstlern, Sushi und einigen der besten Strandpartys der Stadt."}, "bohemia-dubai"], ["p", "b", "Playa Pacha", "playapachadubai", {"fr": "Au FIVE LUXE sur JBR, l’énergie d’Ibiza, une piscine à débordement face à la mer et des DJ jusqu’au coucher du soleil.", "en": "At FIVE LUXE on JBR, Ibiza energy, an infinity pool facing the sea and DJ sets until sunset.", "de": "Im FIVE LUXE an der JBR, Ibiza Energie, ein Infinity Pool mit Meerblick und DJ Sets bis zum Sonnenuntergang."}, "playa-pacha-dubai"], ["p", "b", "SAN Beach", "sanbeach.dubai", {"fr": "Sur Palm West Beach, chic et détendu le jour, animé le soir, face à la grande roue Ain Dubai.", "en": "On Palm West Beach, chic and relaxed by day, lively in the evening, facing the Ain Dubai wheel.", "de": "Am Palm West Beach, tagsüber schick und entspannt, abends lebhaft, mit Blick auf das Riesenrad Ain Dubai."}, "sanbeach.dubai"], ["p", "b", "Sirene by Gaia", "sirene_dxb", {"fr": "Sur J1 Beach, un immense beach club méditerranéen à l’ambiance festive, avec musique et longs déjeuners face à la mer.", "en": "On J1 Beach, a huge Mediterranean beach club with a festive atmosphere, music and long lunches by the sea.", "de": "Am J1 Beach, ein riesiger mediterraner Beach Club mit festlicher Atmosphäre, Musik und langen Mittagessen am Meer."}, "sirene_dxb"], ["p", "b", "Nikki Beach", "nikkibeachdubai", {"fr": "À Pearl Jumeirah, chic et ensoleillé, avec ses célèbres lits blancs et ses fêtes du dimanche.", "en": "At Pearl Jumeirah, chic and sunny, with its famous white daybeds and Sunday parties.", "de": "In Pearl Jumeirah, schick und sonnig, mit seinen berühmten weißen Betten und den Partys am Sonntag."}, "nikkibeachdubai"], ["p", "b", "African Queen", "africanqueen_dubai", {"fr": "Sur J1 Beach, un décor de cinéma, une belle piscine et un accès direct à la plage.", "en": "On J1 Beach, bold cinematic decor, a beautiful pool and direct access to the beach.", "de": "Am J1 Beach, ein filmreifes Dekor, ein schöner Pool und direkter Zugang zum Strand."}, "africanqueen_dubai"], ["p", "b", "Kyma Beach", "kymabeachdubai", {"fr": "Sur la Palm, une parenthèse d’inspiration grecque avec parasols blancs et une longue plage calme.", "en": "On the Palm, a Greek inspired escape with white parasols and a long, calm beach.", "de": "Auf der Palm, eine griechisch inspirierte Auszeit mit weißen Sonnenschirmen und einem langen, ruhigen Strand."}, "kymabeachdubai"], ["p", "b", "Summersalt", "summersaltbeachclub", {"fr": "Au Jumeirah Al Naseem, élégant et calme, avec le coucher du soleil sur le Burj Al Arab.", "en": "At Jumeirah Al Naseem, elegant and calm, with the sunset over the Burj Al Arab.", "de": "Im Jumeirah Al Naseem, elegant und ruhig, mit dem Sonnenuntergang über dem Burj Al Arab."}, "summersaltbeachclub"], ["p", "b", "Be Beach", "bebeachdxb", {"fr": "Festif et proche de la Marina, facile à combiner avec une sortie en yacht.", "en": "Festive and close to the Marina, easy to combine with a yacht outing.", "de": "Ausgelassen und nahe der Marina, leicht mit einem Yachtausflug zu kombinieren."}, "bebeachdxb"], ["p", "b", "La Cantine Beach", "lacantinebeachdubai", {"fr": "Au Delano sur Bluewaters Island, haut de gamme et calme, avec une piscine adultes et une piscine familiale séparée.", "en": "At the Delano on Bluewaters Island, high end and calm, with an adults pool and a separate family pool.", "de": "Im Delano auf Bluewaters Island, exklusiv und ruhig, mit einem Pool für Erwachsene und einem separaten Familienpool."}, "lacantinebeachdubai"], ["p", "b", "Drift", "driftbeachdubai", {"fr": "Au One&Only Royal Mirage, élégant et calme, pour une journée plus détendue.", "en": "At the One&Only Royal Mirage, elegant and calm, for a more relaxed day.", "de": "Im One&Only Royal Mirage, elegant und ruhig, für einen entspannteren Tag."}, "driftbeachdubai"], ["p", "b", "Twiggy by La Cantine", "twiggydubai", {"fr": "Au Park Hyatt sur la Creek, une parenthèse verdoyante et paisible loin de la foule.", "en": "At the Park Hyatt on the Creek, a leafy and peaceful escape away from the crowds.", "de": "Im Park Hyatt am Creek, eine grüne und friedliche Auszeit fernab der Menge."}, "twiggy-dubai"], ["n", "c", "BLU", "clubbludubai", {"fr": "L’un des clubs les plus courus de la ville, avec soirées hip hop et artistes internationaux.", "en": "One of the most popular clubs in the city, with hip hop nights and international artists.", "de": "Einer der angesagtesten Clubs der Stadt, mit Hip Hop Abenden und internationalen Künstlern."}, "clubbludubai"], ["n", "c", "BUND", "bunddxb", {"fr": "Derrière les portes closes de Shanghai Me au DIFC, le club secret, du jeudi au samedi de minuit jusqu’au bout de la nuit.", "en": "Behind closed doors at Shanghai Me in DIFC, the secret club, Thursday to Saturday from midnight until late.", "de": "Hinter verschlossenen Türen im Shanghai Me im DIFC, der geheime Club, Donnerstag bis Samstag ab Mitternacht bis spät."}, "bunddxb"], ["n", "c", "NYX", "nyx__dxb", {"fr": "Caché sous Gaia au DIFC, un club intimiste de soixante dix personnes, house et afro house, comme une fête à la maison.", "en": "Hidden beneath Gaia in DIFC, an intimate club of seventy guests with house and afro house, like a party at home.", "de": "Versteckt unter dem Gaia im DIFC, ein intimer Club für siebzig Gäste mit House und Afro House, wie eine Party zu Hause."}, "nyx-dubai"], ["n", "c", "The Avenue", "theavenueclubdubai", {"fr": "Au 42e étage du Shangri-La sur Sheikh Zayed Road, un club élégant, house et tubes dance.", "en": "On the 42nd floor of the Shangri-La on Sheikh Zayed Road, an elegant club with house and dance hits.", "de": "Im 42. Stock des Shangri-La an der Sheikh Zayed Road, ein eleganter Club mit House und Dance Hits."}, "theavenueclubdubai"], ["n", "c", "Ushuaïa Dubai Harbour", "ushuaiadubai", {"fr": "La célèbre expérience d’Ibiza à Dubai Harbour, avec des shows géants et les plus grands DJ en hiver.", "en": "The famous Ibiza experience in Dubai Harbour, with giant shows and headline DJs in winter.", "de": "Das berühmte Ibiza Erlebnis im Dubai Harbour, mit riesigen Shows und den größten DJs im Winter."}, "ushuaia-dubai"]];
+const SUB = {fr:{g:'Gastronomie',f:'Dîners festifs',b:'Aussi sur la plage',c:'Les clubs',h:'Autres palaces'},en:{g:'Fine dining',f:'Festive dinners',b:'More beach clubs',c:'The clubs',h:'More palace hotels'},de:{g:'Gourmet',f:'Festliche Abendessen',b:'Weitere Beach Clubs',c:'Die Clubs',h:'Weitere Palasthotels'}};
+
+const SEL = {
+ fr:{add:'Ajouter à ma sélection',rem:'Retirer de ma sélection',bar:n=>`Ma sélection · ${n}`,send:'Envoyer',msg:l=>`Bonjour NONSTOP PRIVATE, voici ma sélection pour Dubaï : ${l}. Mes dates : `,how:'Touchez + sur les adresses qui vous plaisent, puis envoyez votre sélection en un message.'},
+ en:{add:'Add to my selection',rem:'Remove from my selection',bar:n=>`My selection · ${n}`,send:'Send',msg:l=>`Hello NONSTOP PRIVATE, here is my selection for Dubai: ${l}. My dates: `,how:'Tap + on the places you like, then send your selection in one message.'},
+ de:{add:'Zu meiner Auswahl',rem:'Aus meiner Auswahl entfernen',bar:n=>`Meine Auswahl · ${n}`,send:'Senden',msg:l=>`Hallo NONSTOP PRIVATE, hier ist meine Auswahl für Dubai: ${l}. Meine Daten: `,how:'Tippen Sie auf + bei den Adressen, die Ihnen gefallen, und senden Sie Ihre Auswahl in einer Nachricht.'}
+};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pick = () => { const h = location.hash.slice(1); if (h in UI) return h; const n = (navigator.language || 'en').slice(0, 2); return n in UI ? n : 'en'; };
+let L = pick();
+let sel = []; try { sel = JSON.parse(localStorage.getItem('np-dubai-sel') || '[]'); } catch (e) { sel = []; }
+const save = () => { try { localStorage.setItem('np-dubai-sel', JSON.stringify(sel)); } catch (e) {} };
+const main = document.getElementById('main');
+
+function card(id, img, name, zone, kicker, tip, info, bookText, waText, ig) {
+  const on = sel.includes(id), s = SEL[L];
+  return `<article class="card" id="v-${id}"><div class="frame"><img src="img/${img}.webp" alt="${esc(name)}" loading="lazy"></div>
+    <div class="k">${esc(kicker)}</div><h3>${esc(name)}</h3><p class="tip">${esc(tip)}</p>${info ? `<p class="info">${esc(info)}</p>` : ''}
+    <div class="acts"><a class="cta" href="${WA + encodeURIComponent(waText)}" target="_blank" rel="noopener">${WAI}${bookText}</a>
+    <button type="button" class="sq${on ? ' on' : ''}" data-sel="${id}" data-name="${esc(name)}" aria-pressed="${on}" aria-label="${on ? s.rem : s.add}">${on ? CHECK : PLUS}</button>
+    ${ig ? `<a class="sq" href="https://www.instagram.com/${ig}/" target="_blank" rel="noopener" aria-label="${esc(name)} Instagram">${IGI}</a>` : ''}</div></article>`;
+}
+function row(r, u) {
+  const [c, g, name, ig, t, img] = r, id = ig, on = sel.includes(id), s = SEL[L];
+  if (img) return card(id, img, name, '', SUB[L][g], t[L], '', u.book, u.wa(name), ig);
+  return `<div class="r" id="v-${id}"><h5>${esc(name)}</h5><p>${esc(t[L])}</p>
+    <div class="acts"><a class="cta" href="${WA + encodeURIComponent(u.wa(name))}" target="_blank" rel="noopener">${WAI}${u.book}</a>
+    <button type="button" class="sq${on ? ' on' : ''}" data-sel="${id}" data-name="${esc(name)}" aria-pressed="${on}" aria-label="${on ? s.rem : s.add}">${on ? CHECK : PLUS}</button>
+    <a class="sq" href="https://www.instagram.com/${ig}/" target="_blank" rel="noopener" aria-label="${esc(name)} Instagram">${IGI}</a></div></div>`;
+}
+function render() {
+  const u = UI[L], s = SEL[L];
+  document.documentElement.lang = L;
+  document.getElementById('langs').innerHTML = Object.keys(UI).map(k => `<button type="button" data-l="${k}" class="${k === L ? 'on' : ''}" aria-pressed="${k === L}">${k.toUpperCase()}</button>`).join('');
+  const order = ['h', 't', 'p', 'n', 'x'];
+  document.getElementById('chips').innerHTML = [...order, 'a', 'v'].map(c => `<a href="#ch-${c}" data-c="${c}">${u.ch[c]}</a>`).join('');
+  let h = `<div class="wrap cover"><div class="in"><div class="frame"><img src="img/cover.webp" alt="Burj Khalifa"></div>
+    <div><h1>${u.cover[0]}</h1><p class="lead">${u.cover[1].split('.')[0]}.</p><p class="small">${s.how}</p><p class="small">${u.cover[2]}</p><div class="gline"></div></div></div></div>`;
+  for (const c of order) {
+    const items = c === 'x' ? X.map(x => { const [ch, img, t] = x, [title, zone, tip, what] = t[L];
+        return card('x-' + img, img, title, zone, zone, tip, '', u.ask, u.wa(what), ''); })
+      : V.filter(v => v[0] === c).map(v => { const [ch, img, name, zone, ig, t] = v, [tip, info] = t[L];
+        return card(img, img, name, zone, zone, tip, info, u.book, u.wa(name), ig); });
+    const subs = [...new Set(ROWS.filter(r => r[0] === c).map(r => r[1]))];
+    const more = subs.map(g => { const rs = ROWS.filter(r => r[1] === g), ph = rs.filter(r => r[5]), tx = rs.filter(r => !r[5]);
+      return `<div class="more"><h4>${SUB[L][g]}</h4></div><div class="grid">${ph.map(r => row(r, u)).join('')}</div>${tx.length ? `<div class="more">${tx.map(r => row(r, u)).join('')}</div>` : ''}`; }).join('');
+    const n = items.length + ROWS.filter(r => r[0] === c).length;
+    h += `<section class="ch wrap" id="ch-${c}"><div class="chh"><h2>${u.ch[c]}</h2><span>${n}</span></div><div class="grid">${items.join('')}</div>${more}</section>`;
+  }
+  h += `<section class="ch wrap" id="ch-a"><div class="chh"><h2>${u.agT}</h2><span>2026/27</span></div>
+    <ul class="ag">${AG[L].map(a => `<li><b>${a[0]}</b><div><strong>${a[1]}</strong><small>${a[2]}</small></div></li>`).join('')}</ul>
+    <div class="acts" style="margin-bottom:40px"><a class="cta" href="${WA + encodeURIComponent(u.agW)}" target="_blank" rel="noopener">${WAI}${u.agB}</a></div></section>`;
+  const g = GO[L];
+  h += `<section class="ch wrap" id="ch-v"><div class="chh"><h2>${g[0]}</h2><span>DXB · DWC</span></div><p class="tip">${g[1]}</p>
+    <div class="acts" style="margin-bottom:40px"><a class="cta" href="${WA + encodeURIComponent(g[3])}" target="_blank" rel="noopener">${WAI}${g[2]}</a></div></section>`;
+  h += `<section class="end wrap"><div class="logo">NONSTOP PRIVATE</div><div class="gline" style="margin-top:16px"></div><h2>${u.end[0]}</h2><p class="tip">${u.end[1]}</p>
+    <div class="acts"><a class="cta" href="${WA + encodeURIComponent(u.end[4])}" target="_blank" rel="noopener">${WAI}${u.end[2]}</a></div>
+    <a class="ghost" href="${u.mem}" target="_blank" rel="noopener">${u.end[3]}</a><p class="small">+33 7 66 90 99 71 · contact@nonstop-private.com</p></section>`;
+  main.innerHTML = h;
+  bar();
+}
+function names() { return sel.map(id => { const b = main.querySelector(`[data-sel="${id}"]`); return b ? b.dataset.name : null; }).filter(Boolean); }
+function bar() {
+  const n = names(), s = SEL[L], b = document.getElementById('bar');
+  b.hidden = !n.length;
+  if (!n.length) return;
+  const t = document.getElementById('barTxt');
+  t.textContent = s.bar(n.length);
+  const sm = document.createElement('small'); sm.textContent = n.join(', '); t.appendChild(sm);
+  const a = document.getElementById('barCta');
+  a.href = WA + encodeURIComponent(s.msg(n.join(', ')));
+  a.innerHTML = WAI + s.send;
+}
+document.addEventListener('click', e => {
+  const l = e.target.closest('[data-l]');
+  if (l) { L = l.dataset.l; history.replaceState(null, '', '#' + L); render(); return; }
+  const b = e.target.closest('[data-sel]');
+  if (b) {
+    const id = b.dataset.sel, i = sel.indexOf(id);
+    if (i < 0) sel.push(id); else sel.splice(i, 1);
+    save();
+    const on = i < 0, s = SEL[L];
+    b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); b.setAttribute('aria-label', on ? s.rem : s.add); b.innerHTML = on ? CHECK : PLUS;
+    bar();
+  }
+});
+const io = new IntersectionObserver(es => { for (const en of es) if (en.isIntersecting) { const c = en.target.id.slice(3); document.querySelectorAll('.chips a').forEach(a => { const on = a.dataset.c === c; a.classList.toggle('on', on); if (on) a.scrollIntoView({inline: 'nearest', block: 'nearest'}); }); } }, {rootMargin: '-40% 0px -55% 0px'});
+const watch = () => { io.disconnect(); document.querySelectorAll('section.ch').forEach(s => io.observe(s)); };
+addEventListener('hashchange', () => { const h = location.hash.slice(1); if (h in UI && h !== L) { L = h; render(); watch(); } });
+render(); watch();
+document.getElementById('langs').addEventListener('click', () => setTimeout(watch, 0));
+}
+</script>
